@@ -1,6 +1,11 @@
 # Order Inventory Platform
 
-A complete **full-stack Golang developer sample project** you can zip and email as a source-code submission.
+This repository contains a full-stack order and inventory management system built using Golang and React. 
+The project demonstrates backend API development with Go (Gin framework), authentication using JWT, 
+database interaction with GORM, and a modern frontend built with React and TypeScript.
+
+The application supports product management, order processing, and inventory tracking, 
+and can be run locally using Docker Compose.
 
 ## What is inside
 - **Backend:** Golang, Gin, GORM, JWT auth, SQLite
